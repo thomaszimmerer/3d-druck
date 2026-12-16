@@ -1,0 +1,31 @@
+# Skådis-Technikwand
+
+Technik unter dem Schreibtisch an einer Skådis-Platte (ca. 76 × 56 cm). Von unten nach oben: Steckdosenleiste, Verdrahtungskanal, darüber von links nach rechts Netzteile (gestapelt), Router quer, Kabelraum, Switch, Mini-PC mit LAN-Stick darüber, Netzteil NAS ganz rechts. Alle Kabel gehen nach unten in den Kanal.
+
+![Skizze](bilder/skizze.png)
+
+## Druckliste
+
+Material PETG · 0,2 mm Schicht · 3 Wände · 15–20 % Infill
+
+| # | Teil | STL | Drucklage | Support | ca. |
+|---|---|---|---|---|---|
+| 1 | Netzteilhalter Switch | [netzteilhalter-59x36-h80-rand3.stl](../netzteilhalter/stl/netzteilhalter-59x36-h80-rand3.stl) | aufrecht | nein | 46 g |
+| 2 | Netzteilhalter Dockingstation | [netzteilhalter-60x36-h80.stl](../netzteilhalter/stl/netzteilhalter-60x36-h80.stl) | aufrecht | nein | 48 g |
+| 3 | Netzteilhalter NAS | [netzteilhalter-56x34.5-h80.stl](../netzteilhalter/stl/netzteilhalter-56x34.5-h80.stl) | aufrecht | nein | 45 g |
+| 4 | Switchhalter MS108GP hochkant | [switchhalter-ms108gp-hochkant.stl](../switchhalter-ms108gp/switchhalter-ms108gp-hochkant.stl) | liegt in Drucklage | nur Hakenzähne | 74 g |
+| 5 | Mini-PC-Halter GMKtec G10 | [minipc-halter-gmktec-g10.stl](../minipc-halter-g10/minipc-halter-gmktec-g10.stl) | wie er hängt | nein | 64 g |
+| 6 | LAN-Stick-Clip quer | [lan-stick-clip-quer.stl](../lan-stick-clip/lan-stick-clip-quer.stl) | auf der Stirnseite | nur unter oberem Haken | 9 g |
+
+Summe ca. 286 g PETG. Details zu jedem Teil im jeweiligen Projektordner.
+
+![Alle Halter](bilder/halter-vorschau.png)
+
+## Hinweise
+- **Montage:** Geräte zuerst in die Halter stecken, dann Halter samt Gerät einhängen (Haken schräg rein, anheben, nach unten kippen). Über jedem Halter reichen ca. 3 cm Luft; Kabel erst danach einstecken.
+- **Kabelraum links vom Switch:** Die LAN-Ports zeigen nach links → dort 70 mm frei für Stecker und Biegeradius.
+- Router hängt quer am vorhandenen Aufhänger – kein Druck nötig.
+
+## Kommt später
+- Halter Steckdosenleiste Brennenstuhl Premium-Line 10-fach (nach Lieferung)
+- 3 Skådis-Laschen für Verdrahtungskanal 50 × 100 (nach Lieferung)
