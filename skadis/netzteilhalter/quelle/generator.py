@@ -1,6 +1,6 @@
 # Skådis-Netzteilhalter senkrecht – Generator (manifold3d)
 # Aufruf: python3 generator.py out.stl '{"psu_breite":56,"psu_tiefe":34.5,"halter_hoehe":80,"boden_rand":4}'
-#         python3 generator.py test   -> Testhaken
+#         python3 generator.py test   -> Testhaken (Kanten 1 mm gerundet; '{"rundung":0}' = scharf)
 import sys, manifold3d as m, numpy as np, trimesh
 P=dict(psu_hoehe=120,psu_breite=60,psu_tiefe=35,spiel=0.8,wand=3,halter_hoehe=0,lippe=8,kabel_breite=14,
 loch_h=15,raster_x=40,raster_z=40,platte=5,haken_b=4.6,haken_steg=5,haken_zahn=3,haken_ueber=4,zapfen_h=10)
@@ -36,7 +36,11 @@ def save(man,fn):
 if __name__=='__main__':
     import json
     if len(sys.argv)>2: P.update(json.loads(sys.argv[2]))
-    if sys.argv[1]=='test': t=save(test(),'skadis-testhaken.stl')
+    if sys.argv[1]=='test':
+        b=test(); r=P.get('rundung',1.0)
+        if r>0:  # morphologisches Oeffnen: nur konvexe Aussenkanten werden rund (wie Switch-/G10-Halter)
+            s_=m.Manifold.sphere(r,16); b=b.minkowski_difference(s_).minkowski_sum(s_)
+        t=save(b,'skadis-testhaken.stl')
     else:
         h,info=halter();t=save(h,sys.argv[1]);print(info)
     print(t.is_watertight,t.bounds)
