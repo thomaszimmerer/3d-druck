@@ -16,6 +16,7 @@ Zum Herunterladen in der Dateiansicht oben rechts auf **Download raw file** klic
 | [Mini-PC-Halter GMKtec G10](skadis/minipc-halter-g10/) | Mini-PC mit 10 mm Luftspalt für die Ansaugung | STLs fertig |
 | [LAN-Stick-Clip](skadis/lan-stick-clip/) | Clip für USB-C-LAN-Adapter, quer | STLs fertig |
 | [Halteplatten Steckdosenleiste](skadis/steckdosenleiste-premium-line/) | Brennenstuhl Premium-Line 10-fach, 4 Haken je Seite | STLs fertig, Probedruck ausstehend |
+| [Kabelkanal-Lasche](skadis/kabelkanal-lasche/) | Verdrahtungskanal 100 × 50, angeschraubt mit M3 | STL fertig, Probedruck ausstehend |
 | [Technikwand](skadis/technikwand/) | Wandplan und Druckliste für alle Technik-Halter | Druckliste fertig |
 | [Testhaken](skadis/testhaken/) | Teststück zum Prüfen der Hakenmaße | getestet, passt |
 

@@ -18,8 +18,9 @@ Material PETG · 0,2 mm Schicht · 3 Wände · 15–20 % Infill
 | 6 | LAN-Stick-Clip quer | [lan-stick-clip-quer.stl](../lan-stick-clip/lan-stick-clip-quer.stl) | auf der Stirnseite | nur unter oberem Haken | 9 g |
 | 7 | Halteplatte Steckdosenleiste links | [halteplatte-links.stl](../steckdosenleiste-premium-line/halteplatte-links.stl) | liegt in Drucklage (kopfüber) | nein · 4 Wände, ≥ 40 % Infill | 30 g |
 | 8 | Halteplatte Steckdosenleiste rechts | [halteplatte-rechts.stl](../steckdosenleiste-premium-line/halteplatte-rechts.stl) | liegt in Drucklage (kopfüber) | nein · 4 Wände, ≥ 40 % Infill | 30 g |
+| 9 | 3 × Kabelkanal-Lasche | [kabelkanal-lasche.stl](../kabelkanal-lasche/kabelkanal-lasche.stl) | liegt in Drucklage (kopfüber) | nein | 3 × 31 g |
 
-Summe ca. 346 g PETG. Details zu jedem Teil im jeweiligen Projektordner.
+Summe ca. 439 g PETG. Details zu jedem Teil im jeweiligen Projektordner.
 
 ![Alle Halter](bilder/halter-vorschau.png)
 
@@ -27,6 +28,3 @@ Summe ca. 346 g PETG. Details zu jedem Teil im jeweiligen Projektordner.
 - **Montage:** Geräte zuerst in die Halter stecken, dann Halter samt Gerät einhängen (Haken schräg rein, anheben, nach unten kippen). Über jedem Halter reichen ca. 3 cm Luft; Kabel erst danach einstecken.
 - **Kabelraum links vom Switch:** Die LAN-Ports zeigen nach links → dort 70 mm frei für Stecker und Biegeradius.
 - Router hängt quer am vorhandenen Aufhänger – kein Druck nötig.
-
-## Kommt später
-- 3 Skådis-Laschen für Verdrahtungskanal 50 × 100 (nach Lieferung)
