@@ -16,8 +16,10 @@ Material PETG · 0,2 mm Schicht · 3 Wände · 15–20 % Infill
 | 4 | Switchhalter MS108GP hochkant | [switchhalter-ms108gp-hochkant.stl](../switchhalter-ms108gp/switchhalter-ms108gp-hochkant.stl) | liegt in Drucklage | nur Hakenzähne | 74 g |
 | 5 | Mini-PC-Halter GMKtec G10 | [minipc-halter-gmktec-g10.stl](../minipc-halter-g10/minipc-halter-gmktec-g10.stl) | wie er hängt | nein | 64 g |
 | 6 | LAN-Stick-Clip quer | [lan-stick-clip-quer.stl](../lan-stick-clip/lan-stick-clip-quer.stl) | auf der Stirnseite | nur unter oberem Haken | 9 g |
+| 7 | Halteplatte Steckdosenleiste links | [halteplatte-links.stl](../steckdosenleiste-premium-line/halteplatte-links.stl) | liegt in Drucklage (kopfüber) | nein · 4 Wände, ≥ 40 % Infill | 30 g |
+| 8 | Halteplatte Steckdosenleiste rechts | [halteplatte-rechts.stl](../steckdosenleiste-premium-line/halteplatte-rechts.stl) | liegt in Drucklage (kopfüber) | nein · 4 Wände, ≥ 40 % Infill | 30 g |
 
-Summe ca. 286 g PETG. Details zu jedem Teil im jeweiligen Projektordner.
+Summe ca. 346 g PETG. Details zu jedem Teil im jeweiligen Projektordner.
 
 ![Alle Halter](bilder/halter-vorschau.png)
 
@@ -27,5 +29,4 @@ Summe ca. 286 g PETG. Details zu jedem Teil im jeweiligen Projektordner.
 - Router hängt quer am vorhandenen Aufhänger – kein Druck nötig.
 
 ## Kommt später
-- Halter Steckdosenleiste Brennenstuhl Premium-Line 10-fach (nach Lieferung)
 - 3 Skådis-Laschen für Verdrahtungskanal 50 × 100 (nach Lieferung)

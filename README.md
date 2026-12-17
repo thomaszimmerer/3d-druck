@@ -15,6 +15,7 @@ Zum Herunterladen in der Dateiansicht oben rechts auf **Download raw file** klic
 | [Switchhalter MS108GP](skadis/switchhalter-ms108gp/) | Mercusys 8-Port-Switch, hochkant oder quer, mit Schnapper | STLs fertig |
 | [Mini-PC-Halter GMKtec G10](skadis/minipc-halter-g10/) | Mini-PC mit 10 mm Luftspalt für die Ansaugung | STLs fertig |
 | [LAN-Stick-Clip](skadis/lan-stick-clip/) | Clip für USB-C-LAN-Adapter, quer | STLs fertig |
+| [Halteplatten Steckdosenleiste](skadis/steckdosenleiste-premium-line/) | Brennenstuhl Premium-Line 10-fach, 4 Haken je Seite | STLs fertig, Probedruck ausstehend |
 | [Technikwand](skadis/technikwand/) | Wandplan und Druckliste für alle Technik-Halter | Druckliste fertig |
 | [Testhaken](skadis/testhaken/) | Teststück zum Prüfen der Hakenmaße | getestet, passt |
 
