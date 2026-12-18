@@ -23,7 +23,7 @@ Die Kontur wurde aus einem Foto mit Meterstab als Maßstab vermessen:
 |---|---|
 | Datei | [`messschieberhalter-preisser-150.stl`](messschieberhalter-preisser-150.stl) |
 | Drucklage | so wie er hängt (Unterkante aufs Bett) |
-| Support | nein (45°-Schrägen unter den Auflagen) |
+| Support | ja (Tree, nur auf Druckplatte) |
 | Material | PETG oder PLA, ca. 20 cm³ |
 | Maße | ca. 71 × 37 mm (Rückplatte), 25 mm tief inkl. Haken |
 

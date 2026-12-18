@@ -8,7 +8,7 @@ Clip für einen Ugreen USB-C-LAN-Adapter (60 × 23 × 15 mm), quer hängend. Der
 - 2 Skådis-Haken (40 mm Abstand), Hakenmaße wie beim [Netzteilhalter](../netzteilhalter/)
 
 ## Drucken
-[`lan-stick-clip-quer.stl`](lan-stick-clip-quer.stl) – **stehend auf der Stirnseite** drucken (ein Haken unten aufs Bett), Support nur unter dem oberen Haken, PETG, ca. 9 g.
+[`lan-stick-clip-quer.stl`](lan-stick-clip-quer.stl) – **stehend auf der Stirnseite** drucken (ein Haken unten aufs Bett), mit Support (Tree, nur auf Druckplatte), PETG, ca. 9 g.
 
 ## Quelle
 [`quelle/generator.py`](quelle/generator.py) – `python3 generator.py out.stl` (nutzt die Haken-Geometrie aus `../netzteilhalter/quelle/generator.py`)

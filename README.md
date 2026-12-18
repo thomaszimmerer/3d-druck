@@ -24,7 +24,8 @@ Zum Herunterladen in der Dateiansicht oben rechts auf **Download raw file** klic
 
 - Material: PETG (PLA geht für leichte Teile auch)
 - 0,2 mm Schichthöhe, 3 Wände, 15–20 % Infill
-- Drucklage und Support stehen im README des jeweiligen Projekts
+- **Support: bei allen Haltern nötig** (Tree-Support, nur auf Druckplatte) – v. a. unter den Haken bzw. Hakenzähnen
+- Drucklage steht im README des jeweiligen Projekts
 
 ## Skådis-Hakenmaße (getestet)
 

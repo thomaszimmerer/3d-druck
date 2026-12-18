@@ -14,7 +14,7 @@ Halter für den Mini-PC GMKtec G10 mit guter Belüftung – Ersatz für die mitg
 - Außenmaße 110 × 104 mm, 59 mm tief (+ Haken), Außenkanten 1 mm gerundet
 
 ## Drucken
-[`minipc-halter-gmktec-g10.stl`](minipc-halter-gmktec-g10.stl) – so wie er hängt (Unterkante aufs Bett), **ohne Support**, PETG, ca. 64 g.
+[`minipc-halter-gmktec-g10.stl`](minipc-halter-gmktec-g10.stl) – so wie er hängt (Unterkante aufs Bett), **mit Support** (Tree, nur auf Druckplatte), PETG, ca. 64 g.
 
 ## Montage
 1. Halter schräg ansetzen, Haken in die Schlitze, nach unten kippen.

@@ -9,7 +9,7 @@ Lasche zum Aufhängen eines Verdrahtungskanals (Boden 98,5 mm breit, 50 mm tief,
 - Waagerechtes Langloch 30 mm, seitlicher Mutterschlitz für M3
 
 ## Drucken
-[`kabelkanal-lasche.stl`](kabelkanal-lasche.stl) – liegt schon in Drucklage (**kopfüber**, Zähne zeigen nach oben), **ohne Support**.
+[`kabelkanal-lasche.stl`](kabelkanal-lasche.stl) – liegt schon in Drucklage (**kopfüber**, Zähne zeigen nach oben), **mit Support** (Tree, nur auf Druckplatte).
 PETG, 3 Stück à ca. 31 g.
 
 ## Montage

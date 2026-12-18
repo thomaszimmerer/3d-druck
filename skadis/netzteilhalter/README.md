@@ -22,7 +22,7 @@ Parametrischer Halter, mit dem Netzteile hochkant an der IKEA-Skådis-Lochwand h
 | 23 × 15 (USB-LAN-Stick, senkrecht) | 60 | 4 | 30,6 × 22,6 × 60 | [`lan-stick-23x15-h60-senkrecht.stl`](stl/lan-stick-23x15-h60-senkrecht.stl) – ersetzt durch den [LAN-Stick-Clip](../lan-stick-clip/) |
 
 ## Drucken
-Aufrecht (Boden aufs Bett), ohne Support, PETG, ca. 45–48 g.
+Aufrecht (Boden aufs Bett), **mit Support** (Tree, nur auf Druckplatte), PETG, ca. 45–48 g.
 
 ## Feste Werte (bewährt)
 

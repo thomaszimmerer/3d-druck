@@ -11,7 +11,7 @@ Nachbau der mitgelieferten Wandplatte der Brennenstuhl Premium-Line (Art. 195550
 - Hakenspalten 7,5 und −32,5 mm von der Plattenaußenkante → bei 549 mm Leiste + 2 × 13 mm Überstand passen beide Platten genau ins Raster
 
 ## Drucken
-[`halteplatte-links.stl`](halteplatte-links.stl) und [`halteplatte-rechts.stl`](halteplatte-rechts.stl) – liegen schon in Drucklage (**kopfüber**, alle Zähne zeigen nach oben), **ohne Support**.
+[`halteplatte-links.stl`](halteplatte-links.stl) und [`halteplatte-rechts.stl`](halteplatte-rechts.stl) – liegen schon in Drucklage (**kopfüber**, alle Zähne zeigen nach oben), **mit Support** (Tree, nur auf Druckplatte).
 PETG, **4 Wände, mind. 40 % Infill**, je ca. 30 g.
 
 Tipp: erst eine Platte drucken und prüfen (gleitet sie, rastet die Zunge ein, passen die Haken ins Raster), dann die zweite.

@@ -12,8 +12,8 @@ Halter für den 8-Port-Switch Mercusys MS108GP (171 × 98 × 27 mm) – ohne Dru
 
 | Variante | Datei | Aufbau | Drucken |
 |---|---|---|---|
-| **hochkant** (aktuell) | [`switchhalter-ms108gp-hochkant.stl`](switchhalter-ms108gp-hochkant.stl) | Stirnwände oben/unten, Port-Seite links offen, Schnapper oben links, 2 Haken (80 mm) mit je 3 Stützzapfen, 105 × 178 mm | liegt schon in Drucklage (rechte Kante aufs Bett), Support nur für die 2 Hakenzähne (Tree, nur auf Druckplatte), ca. 74 g PETG |
-| quer | [`switchhalter-ms108gp-quer.stl`](switchhalter-ms108gp-quer.stl) | Einschieben von oben, unten zwei Eckanschläge (6 mm), 3 Haken (80 mm) | so wie er hängt, ohne Support, ca. 69 g PETG |
+| **hochkant** (aktuell) | [`switchhalter-ms108gp-hochkant.stl`](switchhalter-ms108gp-hochkant.stl) | Stirnwände oben/unten, Port-Seite links offen, Schnapper oben links, 2 Haken (80 mm) mit je 3 Stützzapfen, 105 × 178 mm | liegt schon in Drucklage (rechte Kante aufs Bett), mit Support (Tree, nur auf Druckplatte), ca. 74 g PETG |
+| quer | [`switchhalter-ms108gp-quer.stl`](switchhalter-ms108gp-quer.stl) | Einschieben von oben, unten zwei Eckanschläge (6 mm), 3 Haken (80 mm) | so wie er hängt, mit Support (Tree, nur auf Druckplatte), ca. 69 g PETG |
 
 ## Montage / Abnehmen
 1. Halter schräg ansetzen, Haken in die Schlitze, nach unten kippen.
